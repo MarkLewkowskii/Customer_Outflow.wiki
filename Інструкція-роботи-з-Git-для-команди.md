@@ -1,5 +1,5 @@
 # **Інструкція роботи з Git для команди:**
-
+## Інструкція взята з [Colab написаний Team Lead-ом](https://colab.research.google.com/drive/1DiTuW9_gxEZJQifIVwW84SsaIsKfwN5L?usp=sharing)
 
 ## 1.  Клонування репозиторію:
 
